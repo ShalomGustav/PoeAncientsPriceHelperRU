@@ -6,7 +6,7 @@
 
 **Актуальная стабильная версия: 3.16.9**
 
-[Скачать установщик Windows x64](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/latest/download/ShalomGustav.PoeAncientsPriceHelperRU-win-Setup.exe) · [Релизы](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/latest) · [Что изменилось](docs/releases/3.16.9.md)
+[Скачать установщик Windows x64](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/latest/download/ShalomGustav.PoeAncientsPriceHelperRU-win-Setup.exe) · [Все релизы](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases) · [История версий](CHANGELOG.md) · [Что изменилось](docs/releases/3.16.9.md)
 
 Если RU-версия уже установлена через Setup, переустанавливать её не нужно: запустите приложение, дождитесь загрузки обновления и перезапустите его.
 
