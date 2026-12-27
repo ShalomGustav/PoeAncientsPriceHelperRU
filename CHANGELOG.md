@@ -4,6 +4,8 @@
 
 | Версия | Основные изменения | Релиз |
 |---|---|---|
+| 3.17.3 | Инвентарь, восстановление пропущенных карточек и очередь Trade | [Открыть](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/tag/v3.17.3) |
+| 3.17.2 | Исходные валюты объявлений, конвертация котировок и оценка инвентаря | [Открыть](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/tag/v3.17.2) |
 | 3.16.9 | Точность распознавания и количества | [Открыть](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/tag/v3.16.9) |
 | 3.16.8 | Точность OCR и независимое обновление цен | [Открыть](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/tag/v3.16.8) |
 | 3.16.7 | Именные камни и Trade | [Открыть](https://github.com/ShalomGustav/PoeAncientsPriceHelperRU/releases/tag/v3.16.7) |
